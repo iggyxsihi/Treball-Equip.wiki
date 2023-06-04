@@ -1,0 +1,3 @@
+En resum, hem tingut vàries complicacions en el tema de Phaser.io, ens ha costat bastant entendre el seu funcionament. Com es pot comprovar no hem fet tot el que hem proposat en el disseny inicial del videojoc, hem anat a última hora i aquestes han estat les conseqüències( no poder acabar-ho tot).
+
+Per altre banda, la veritat es que a partir de aquest projecte, tot i anar a última hora, hem après bastant de VUE.js i Phaser.io. Hi han coses que no hem sabut implamentar però ho hem intentat. 
