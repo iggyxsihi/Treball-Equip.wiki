@@ -1,0 +1,1 @@
+El joc es basa simplement de defensar la torre. Com ho hem fet això? Cada poc temps apareixeran enemics al principi del recorregut, aquests enemics passaran per tot el mapa seguint un camí predefinit. El jugador haurà de anar posant les torretes de forma estrategica per poder matar els enemics abans de que arribin a la torre i es perdi una vida. 
